@@ -152,10 +152,6 @@ Esses argumentos são usados pelos testes de UI; no uso normal o app chama a API
 
 ## Referência visual do desafio
 
-Imagens de referência do enunciado (opcional), na raiz do projeto:
+Imagens de referência do enunciado na raiz do projeto
 
-- `filmes-em-breve-1.png`
-- `filmes-em-breve-2.png`
-
----
 
