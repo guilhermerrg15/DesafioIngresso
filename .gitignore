@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+
+# Xcode — por usuário / máquina
+xcuserdata/
+*.xcuserstate
+
+# Build
+build/
+DerivedData/
+
+# Swift PM (artefatos locais de build; manter Package.resolved no repo)
+.swiftpm/configuration/
+
+# CocoaPods (se um dia usar)
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# Fastlane (opcional)
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Code coverage / relatórios
+*.gcno
+*.gcda
+*.profdata
+
+# Ambiente / secrets (nunca commitar chaves)
+.env
+*.pem

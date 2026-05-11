@@ -6,8 +6,31 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		E387C0DB2FAAA2A7007CBBDD /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = E387BF512FAAA065007CBBDD /* Kingfisher */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E387BF562FAAA065007CBBDD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E387BF2B2FAAA063007CBBDD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E387BF322FAAA063007CBBDD;
+			remoteInfo = DesafioIngresso;
+		};
+		E387CF092FAAA070007CBBDD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E387BF2B2FAAA063007CBBDD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E387BF322FAAA063007CBBDD;
+			remoteInfo = DesafioIngresso;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		E387BF332FAAA063007CBBDD /* DesafioIngresso.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DesafioIngresso.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E387BF522FAAA065007CBBDD /* DesafioIngressoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DesafioIngressoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E387CF012FAAA070007CBBDD /* DesafioIngressoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DesafioIngressoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -16,10 +39,35 @@
 			path = DesafioIngresso;
 			sourceTree = "<group>";
 		};
+		E387BF532FAAA065007CBBDD /* DesafioIngressoTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DesafioIngressoTests;
+			sourceTree = "<group>";
+		};
+		E387CF022FAAA070007CBBDD /* DesafioIngressoUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DesafioIngressoUITests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		E387BF302FAAA063007CBBDD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E387C0DB2FAAA2A7007CBBDD /* Kingfisher in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E387BF5E2FAAA065007CBBDD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E387CF042FAAA070007CBBDD /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +81,8 @@
 			isa = PBXGroup;
 			children = (
 				E387BF352FAAA063007CBBDD /* DesafioIngresso */,
+				E387BF532FAAA065007CBBDD /* DesafioIngressoTests */,
+				E387CF022FAAA070007CBBDD /* DesafioIngressoUITests */,
 				E387BF342FAAA063007CBBDD /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +91,8 @@
 			isa = PBXGroup;
 			children = (
 				E387BF332FAAA063007CBBDD /* DesafioIngresso.app */,
+				E387BF522FAAA065007CBBDD /* DesafioIngressoTests.xctest */,
+				E387CF012FAAA070007CBBDD /* DesafioIngressoUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -65,10 +117,57 @@
 			);
 			name = DesafioIngresso;
 			packageProductDependencies = (
+				E387BF512FAAA065007CBBDD /* Kingfisher */,
 			);
 			productName = DesafioIngresso;
 			productReference = E387BF332FAAA063007CBBDD /* DesafioIngresso.app */;
 			productType = "com.apple.product-type.application";
+		};
+		E387BF542FAAA065007CBBDD /* DesafioIngressoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E387BF602FAAA065007CBBDD /* Build configuration list for PBXNativeTarget "DesafioIngressoTests" */;
+			buildPhases = (
+				E387BF5D2FAAA065007CBBDD /* Sources */,
+				E387BF5E2FAAA065007CBBDD /* Frameworks */,
+				E387BF5F2FAAA065007CBBDD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E387BF552FAAA065007CBBDD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E387BF532FAAA065007CBBDD /* DesafioIngressoTests */,
+			);
+			name = DesafioIngressoTests;
+			packageProductDependencies = (
+			);
+			productName = DesafioIngressoTests;
+			productReference = E387BF522FAAA065007CBBDD /* DesafioIngressoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E387CF002FAAA070007CBBDD /* DesafioIngressoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E387CF0C2FAAA070007CBBDD /* Build configuration list for PBXNativeTarget "DesafioIngressoUITests" */;
+			buildPhases = (
+				E387CF032FAAA070007CBBDD /* Sources */,
+				E387CF042FAAA070007CBBDD /* Frameworks */,
+				E387CF052FAAA070007CBBDD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E387CF0A2FAAA070007CBBDD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E387CF022FAAA070007CBBDD /* DesafioIngressoUITests */,
+			);
+			name = DesafioIngressoUITests;
+			packageProductDependencies = (
+			);
+			productName = DesafioIngressoUITests;
+			productReference = E387CF012FAAA070007CBBDD /* DesafioIngressoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
@@ -83,6 +182,14 @@
 					E387BF322FAAA063007CBBDD = {
 						CreatedOnToolsVersion = 26.4.1;
 					};
+					E387BF542FAAA065007CBBDD = {
+						CreatedOnToolsVersion = 26.4.1;
+						TestTargetID = E387BF322FAAA063007CBBDD;
+					};
+					E387CF002FAAA070007CBBDD = {
+						CreatedOnToolsVersion = 26.4.1;
+						TestTargetID = E387BF322FAAA063007CBBDD;
+					};
 				};
 			};
 			buildConfigurationList = E387BF2E2FAAA063007CBBDD /* Build configuration list for PBXProject "DesafioIngresso" */;
@@ -94,18 +201,37 @@
 			);
 			mainGroup = E387BF2A2FAAA063007CBBDD;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				E387BF502FAAA065007CBBDD /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = E387BF342FAAA063007CBBDD /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				E387BF322FAAA063007CBBDD /* DesafioIngresso */,
+				E387BF542FAAA065007CBBDD /* DesafioIngressoTests */,
+				E387CF002FAAA070007CBBDD /* DesafioIngressoUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		E387BF312FAAA063007CBBDD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E387BF5F2FAAA065007CBBDD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E387CF052FAAA070007CBBDD /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +248,34 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E387BF5D2FAAA065007CBBDD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E387CF032FAAA070007CBBDD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E387BF552FAAA065007CBBDD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E387BF322FAAA063007CBBDD /* DesafioIngresso */;
+			targetProxy = E387BF562FAAA065007CBBDD /* PBXContainerItemProxy */;
+		};
+		E387CF0A2FAAA070007CBBDD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E387BF322FAAA063007CBBDD /* DesafioIngresso */;
+			targetProxy = E387CF092FAAA070007CBBDD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		E387BF3C2FAAA065007CBBDD /* Debug */ = {
@@ -178,7 +331,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -236,7 +389,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -310,6 +463,84 @@
 			};
 			name = Release;
 		};
+		E387BF572FAAA065007CBBDD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LYWHM8UYDW;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = guilherme.gomes.DesafioIngressoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DesafioIngresso.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DesafioIngresso";
+			};
+			name = Debug;
+		};
+		E387BF582FAAA065007CBBDD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LYWHM8UYDW;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = guilherme.gomes.DesafioIngressoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DesafioIngresso.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DesafioIngresso";
+			};
+			name = Release;
+		};
+		E387CF072FAAA070007CBBDD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LYWHM8UYDW;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = guilherme.gomes.DesafioIngressoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DesafioIngresso;
+			};
+			name = Debug;
+		};
+		E387CF082FAAA070007CBBDD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LYWHM8UYDW;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = guilherme.gomes.DesafioIngressoUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = DesafioIngresso;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -331,7 +562,44 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		E387BF602FAAA065007CBBDD /* Build configuration list for PBXNativeTarget "DesafioIngressoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E387BF572FAAA065007CBBDD /* Debug */,
+				E387BF582FAAA065007CBBDD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E387CF0C2FAAA070007CBBDD /* Build configuration list for PBXNativeTarget "DesafioIngressoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E387CF072FAAA070007CBBDD /* Debug */,
+				E387CF082FAAA070007CBBDD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		E387BF502FAAA065007CBBDD /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E387BF512FAAA065007CBBDD /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E387BF502FAAA065007CBBDD /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = E387BF2B2FAAA063007CBBDD /* Project object */;
 }
